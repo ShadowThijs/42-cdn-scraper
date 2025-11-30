@@ -1,0 +1,4 @@
+pdfs/
+target/
+Cargo.lock
+valid_urls.txt
