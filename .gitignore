@@ -1,4 +1,4 @@
-pdfs/
+*pdfs/
 target/
 Cargo.lock
-valid_urls.txt
+*valid_urls.txt
